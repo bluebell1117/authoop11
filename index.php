@@ -9,5 +9,11 @@ while ($row = $users->fetch_assoc()) {
     foreach ($row as $key => $value) {
         echo "[$key] => $value\n";
     }
+
+
+
+
+    echo "HIII";
+    
 }
 ?>
